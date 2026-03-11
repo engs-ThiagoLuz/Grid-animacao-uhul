@@ -21,9 +21,18 @@ body {
     "footer footer";
 }
 
-.header,
-.sidebar,
-.content,
+.header{
+  padding: 20px;
+}
+
+.sidebar {
+  padding: 20px;
+}
+
+.content {
+  padding: 20px;
+}
+
 .footer {
   padding: 20px;
 }
@@ -70,6 +79,13 @@ body {
   display: block;
   padding: 10px;
   border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.menu a:hover {
+  background: #2563eb;
+  color: white;
+  transform: translateX(5px);
 }
 
 .card {

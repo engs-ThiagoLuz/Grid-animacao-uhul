@@ -95,3 +95,14 @@ body {
   margin-bottom: 20px;
   border-radius: 8px;
 }
+
+.titulo-principal::after {
+  content: " ✨";
+}
+
+.menu a::before {
+  content: "➜ ";
+  color: #2563eb;
+  font-weight: bold;
+}
+

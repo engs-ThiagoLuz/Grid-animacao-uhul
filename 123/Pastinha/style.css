@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: 80px 1fr 60px;
+  grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+}
+
+.header{
+  padding: 20px;
+}
+
+.sidebar {
+  padding: 20px;
+}
+
+.content {
+  padding: 20px;
+}
+
+.footer {
+  padding: 20px;
+}
+
+.header {
+  grid-area: header;
+  background: #1f2937;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background: #e5e7eb;
+}
+
+.content {
+  grid-area: content;
+  background: white;
+}
+
+.footer {
+  grid-area: footer;
+  background: #111827;
+  color: white;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu {
+  list-style: none;
+}
+
+.menu li {
+  margin-bottom: 10px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #111827;
+  display: block;
+  padding: 10px;
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.menu a:hover {
+  background: #2563eb;
+  color: white;
+  transform: translateX(5px);
+}
+
+.card {
+  background: #f9fafb;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.titulo-principal::after {
+  content: " ✨";
+}
+
+.menu a::before {
+  content: "➜ ";
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.menu a:hover::before {
+  color: white;
+}
+
+.titulo-principal {
+  animation: surgir 1s ease;
+}
+
+.destaque {
+  animation: flutuar 2s ease-in-out infinite;
+}
+
+@keyframes surgir {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes flutuar {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
